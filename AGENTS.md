@@ -18,6 +18,8 @@ keywords: ["civic-source", "us-code-tracker", "us-code", "cap-citation-pipeline"
 
 > **Organization:** [civic-source](https://github.com/civic-source) | **Impact Profile:** Public Civic Data (FIPS Low / GSA-TTS Playbook v1.0.0 Aligned) | **Scope:** Multi-repo workspace (`us-code-tracker`, `us-code`, `cap-citation-pipeline`, `.github`)
 
+Read the [shared agent guidance](AGENT-GUIDANCE.md) alongside this project contract. Repository-specific approval and verification gates continue to apply.
+
 ## Quick Reference
 
 | Rule | Requirement |
